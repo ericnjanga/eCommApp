@@ -1,0 +1,74 @@
+[
+  {
+    "id": "linen-weekender",
+    "name": "Linen Weekender",
+    "category": "Bags",
+    "price": 148,
+    "rating": 4.9,
+    "reviews": 86,
+    "badge": "Bestseller",
+    "description": "A softly structured carry-all in heavyweight European linen.",
+    "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=1200&q=85",
+    "colors": ["Oat", "Espresso", "Olive"]
+  },
+  {
+    "id": "arc-table-lamp",
+    "name": "Arc Table Lamp",
+    "category": "Home",
+    "price": 219,
+    "rating": 4.8,
+    "reviews": 42,
+    "badge": "New",
+    "description": "A warm pool of light shaped by hand-brushed brass and opal glass.",
+    "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=1200&q=85",
+    "colors": ["Brass", "Black"]
+  },
+  {
+    "id": "everyday-ceramics",
+    "name": "Everyday Ceramics",
+    "category": "Home",
+    "price": 96,
+    "rating": 4.7,
+    "reviews": 64,
+    "badge": "Small batch",
+    "description": "Four tactile stoneware cups, each finished by hand.",
+    "image": "https://images.unsplash.com/photo-1610701596007-11502861dcfa?auto=format&fit=crop&w=1200&q=85",
+    "colors": ["Chalk", "Clay"]
+  },
+  {
+    "id": "studio-throw",
+    "name": "Studio Wool Throw",
+    "category": "Textiles",
+    "price": 172,
+    "rating": 4.9,
+    "reviews": 31,
+    "badge": "Limited",
+    "description": "A generous merino throw woven with a quiet, graphic border.",
+    "image": "https://images.unsplash.com/photo-1583845112203-454c2254ed9e?auto=format&fit=crop&w=1200&q=85",
+    "colors": ["Sand", "Ink"]
+  },
+  {
+    "id": "field-notebook-set",
+    "name": "Field Notebook Set",
+    "category": "Desk",
+    "price": 34,
+    "rating": 4.6,
+    "reviews": 109,
+    "badge": "",
+    "description": "Three lay-flat notebooks made from recycled cotton paper.",
+    "image": "https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=1200&q=85",
+    "colors": ["Natural", "Rust", "Forest"]
+  },
+  {
+    "id": "form-catchall",
+    "name": "Form Catchall",
+    "category": "Objects",
+    "price": 58,
+    "rating": 4.8,
+    "reviews": 53,
+    "badge": "",
+    "description": "A sculptural tray cast in solid, softly polished aluminum.",
+    "image": "https://images.unsplash.com/photo-1603006905003-be475563bc59?auto=format&fit=crop&w=1200&q=85",
+    "colors": ["Silver", "Bronze"]
+  }
+]

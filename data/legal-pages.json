@@ -1,0 +1,26 @@
+{
+  "privacy": {
+    "eyebrow": "Your information", "title": "Privacy Policy", "updated": "2026-08-13",
+    "intro": "Your trust matters. This policy describes what information Morrow collects, why we use it, and the choices available to you.",
+    "sections": [
+      { "title": "Information we collect", "anchorId": "information-we-collect", "paragraphs": ["We may collect contact, delivery, payment, and order information you provide. We also collect limited technical data such as device type and site interactions through cookies and similar technologies."] },
+      { "title": "How we use information", "anchorId": "how-we-use-information", "paragraphs": ["We use information to fulfil orders, provide support, operate and improve the store, prevent fraud, and send marketing only where you have agreed to receive it."] },
+      { "title": "How we share information", "anchorId": "how-we-share-information", "paragraphs": ["We share information only with service providers needed to run our business, such as payment, delivery, hosting, and analytics partners, or when required by law. We do not sell personal information."] },
+      { "title": "Retention and security", "anchorId": "retention-and-security", "paragraphs": ["We keep personal information only for as long as needed for the purposes described here and to meet legal obligations. We use appropriate safeguards, though no online service can guarantee absolute security."] },
+      { "title": "Your choices", "anchorId": "your-choices", "paragraphs": ["Depending on where you live, you may have rights to access, correct, delete, or restrict use of your information. You can unsubscribe from marketing at any time."] },
+      { "title": "Contact", "anchorId": "contact", "paragraphs": ["For privacy questions or requests, contact privacy@morrow.example. This sample policy should be adapted to the store's actual practices and reviewed by qualified counsel before launch."] }
+    ]
+  },
+  "terms": {
+    "eyebrow": "The fine print", "title": "Terms & Conditions", "updated": "2026-08-13",
+    "intro": "These terms explain the rules for using the Morrow website and purchasing our products. We've written them to be as straightforward as possible.",
+    "sections": [
+      { "title": "Using our site", "anchorId": "using-our-site", "paragraphs": ["By visiting or purchasing from Morrow, you agree to these terms. You must be able to enter a binding agreement in your place of residence to place an order.", "Please use the site lawfully and do not attempt to interfere with its operation or security."] },
+      { "title": "Products and orders", "anchorId": "products-and-orders", "paragraphs": ["We make every effort to present product colours, details, and availability accurately. Natural materials and handcrafted processes may create small variations that are part of each object's character.", "We may decline or cancel an order if an item is unavailable, pricing is incorrect, or fraud is suspected. If payment has been taken, it will be refunded."] },
+      { "title": "Pricing and payment", "anchorId": "pricing-and-payment", "paragraphs": ["Prices are shown in US dollars unless stated otherwise. Taxes and shipping charges are calculated at checkout. Payment must be authorized before an order is confirmed."] },
+      { "title": "Shipping and returns", "anchorId": "shipping-and-returns", "paragraphs": ["Estimated delivery windows are provided as guidance and may be affected by circumstances outside our control. Returns of unused goods in original condition are accepted within 30 days of delivery, subject to our return instructions."] },
+      { "title": "Liability", "anchorId": "liability", "paragraphs": ["To the extent permitted by law, Morrow is not liable for indirect or consequential losses arising from your use of the site or products. Nothing in these terms limits rights that cannot legally be limited."] },
+      { "title": "Contact", "anchorId": "contact", "paragraphs": ["Questions about these terms may be sent to hello@morrow.example. This sample policy should be reviewed by qualified counsel before the store accepts real orders."] }
+    ]
+  }
+}

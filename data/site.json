@@ -1,0 +1,14 @@
+{
+  "brand": "Morrow",
+  "announcement": "Complimentary shipping on orders over $100",
+  "hero": {
+    "eyebrow": "The Autumn Edit · 2026",
+    "title": "Useful objects,\nbeautifully considered.",
+    "body": "A collection of enduring goods for slower mornings, thoughtful spaces, and everyday rituals."
+  },
+  "values": [
+    { "number": "01", "title": "Made to last", "body": "Materials chosen for the way they wear in, not wear out." },
+    { "number": "02", "title": "Considered origins", "body": "Small workshops, responsible processes, transparent partners." },
+    { "number": "03", "title": "Quietly useful", "body": "Purposeful forms that make the everyday feel a little better." }
+  ]
+}
